@@ -1,0 +1,12 @@
+{
+  "number": 71,
+  "name": "BatchQueueSimulator",
+  "short": "Batch scheduling simulation",
+  "summary": "Inspect queueing latency and batch utilization using explicit synthetic arrival and service-time models.",
+  "scope": "Discrete-event batching simulation with declared .8+.3*batch service cost, not actual inference latency, serving throughput or measured hardware performance.",
+  "skills": [
+    "Python",
+    "Data Processing",
+    "Software Testing"
+  ]
+}

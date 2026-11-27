@@ -1,0 +1,50 @@
+{
+  "project": "BatchQueueSimulator",
+  "number": 71,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-11-27T04:40:34Z",
+  "duration_seconds": 0.25075817108154297,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "13a377cc269c5970395fd01b922c3352ba632ead1e59758d06eaabf1e8e3b125",
+    "project.json": "b33e7d8b3b43644ead5309aeaf3bdb0f22a93987471bde8ac7227c6d5566699f",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "single": {
+      "p50_latency": 74.15253741022404,
+      "p95_latency": 131.8792419935958,
+      "completed": 250,
+      "elapsed_simulated": 275.00000000000256,
+      "batches": 250,
+      "mean_batch_size": 1.0
+    },
+    "batch_4": {
+      "p50_latency": 4.051025444504402,
+      "p95_latency": 9.152137819997805,
+      "completed": 250,
+      "elapsed_simulated": 141.0055051895885,
+      "batches": 75,
+      "mean_batch_size": 3.3333333333333335
+    },
+    "checks": [
+      "Every synthetic request completes once",
+      "Batch capacity enforced"
+    ],
+    "scope": "Discrete-event batching simulation with declared .8+.3*batch service cost, not actual inference latency, serving throughput or measured hardware performance."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}

@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BatchQueueSimulator</title><style>body{font:16px system-ui;background:#0c1524;color:#ecf4ff;max-width:1100px;margin:40px auto;padding:24px}h1{font-size:40px}p{line-height:1.6;color:#bfd0df}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#14283b;border-radius:16px;padding:24px}strong{color:#58e0b8}</style><h1>BatchQueueSimulator</h1><p><strong>Measured local experiment</strong> · 2026-11-27T04:40:34Z</p><p>Discrete-event batching simulation with declared .8+.3*batch service cost, not actual inference latency, serving throughput or measured hardware performance.</p><pre>{
+  &quot;single&quot;: {
+    &quot;p50_latency&quot;: 74.15253741022404,
+    &quot;p95_latency&quot;: 131.8792419935958,
+    &quot;completed&quot;: 250,
+    &quot;elapsed_simulated&quot;: 275.00000000000256,
+    &quot;batches&quot;: 250,
+    &quot;mean_batch_size&quot;: 1.0
+  },
+  &quot;batch_4&quot;: {
+    &quot;p50_latency&quot;: 4.051025444504402,
+    &quot;p95_latency&quot;: 9.152137819997805,
+    &quot;completed&quot;: 250,
+    &quot;elapsed_simulated&quot;: 141.0055051895885,
+    &quot;batches&quot;: 75,
+    &quot;mean_batch_size&quot;: 3.3333333333333335
+  },
+  &quot;checks&quot;: [
+    &quot;Every synthetic request completes once&quot;,
+    &quot;Batch capacity enforced&quot;
+  ],
+  &quot;scope&quot;: &quot;Discrete-event batching simulation with declared .8+.3*batch service cost, not actual inference latency, serving throughput or measured hardware performance.&quot;
+}</pre><p>Authored small fixtures unless explicitly stated otherwise. Inspect errors, assumptions and limitations before sharing. No automatic external actions.</p></html>
